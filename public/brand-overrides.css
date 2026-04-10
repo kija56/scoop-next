@@ -1,0 +1,136 @@
+/* Scoop enterprise brand overrides */
+:root {
+  --scoop-primary: #350d4f;
+  --scoop-primary-dark: #240936;
+  --scoop-accent: #15c2a2;
+  --scoop-accent-dark: #0e9d83;
+  --scoop-text: #24143a;
+  --scoop-muted: #675b7a;
+  --scoop-bg-soft: #f7f2fb;
+}
+
+/* global text tone */
+body {
+  color: var(--scoop-muted);
+}
+
+/* primary buttons/backgrounds */
+.gh,
+.sh,
+.tl:hover,
+.c:hover .km,
+.b .zm:hover {
+  background-color: var(--scoop-primary) !important;
+}
+
+/* active/brand text */
+.mk,
+.xl:hover,
+.b .bn:hover,
+.c:hover .mm {
+  color: var(--scoop-primary) !important;
+  fill: var(--scoop-primary) !important;
+}
+
+/* accent hovers */
+.sl:hover,
+.vl:hover {
+  background-color: var(--scoop-accent) !important;
+  fill: var(--scoop-accent) !important;
+}
+
+/* accent circles in feature cards */
+.nh,
+.oh,
+.mh {
+  background-color: var(--scoop-accent) !important;
+}
+
+/* dark surfaces */
+.eh,
+.b .sm,
+.b .rm {
+  background-color: var(--scoop-primary-dark) !important;
+}
+
+/* borders and focus ring */
+.rl:hover,
+.dm:focus,
+.b .dn:focus,
+.c:hover .jm {
+  border-color: var(--scoop-primary) !important;
+}
+
+/* CTA section */
+section.gh {
+  background-color: var(--scoop-primary) !important;
+}
+
+
+/* Systems cards: visibility and interaction */
+#systems .system-card-link {
+  border: 1px solid #d9cfe5;
+  border-radius: 14px;
+  padding: 14px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(53, 13, 79, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+#systems .system-card-link:hover {
+  transform: translateY(-4px);
+  border-color: #350d4f;
+  box-shadow: 0 14px 30px rgba(53, 13, 79, 0.18);
+}
+
+#systems .system-card-link .c {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #ece5f3;
+  background: #fbf8ff;
+}
+
+#systems .system-card-link h4 {
+  transition: color 0.2s ease;
+}
+
+#systems .system-card-link:hover h4 {
+  color: #350d4f;
+}
+
+#systems .system-card-link p {
+  color: #675b7a;
+}
+
+/* Dark mode support for system cards */
+.b #systems .system-card-link {
+  background: #1f1730;
+  border-color: #3c334f;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+}
+
+.b #systems .system-card-link .c {
+  background: #251c39;
+  border-color: #413757;
+}
+
+.b #systems .system-card-link h4,
+.b #systems .system-card-link p {
+  color: #ffffff;
+}
+
+
+/* Navbar logo sizing fix */
+header img[alt="ScoopWorks Logo"] {
+  height: 48px;
+  width: auto;
+  max-width: 220px;
+  object-fit: contain;
+}
+
+@media (max-width: 767px) {
+  header img[alt="ScoopWorks Logo"] {
+    height: 38px;
+    max-width: 180px;
+  }
+}
