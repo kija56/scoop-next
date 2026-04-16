@@ -14,7 +14,7 @@ export const products: Product[] = [
     title: "Enterprise Resource Planning",
     description:
       "Unify every aspect of your organization from procurement and production to distribution and finance.",
-    image: "/images/system-erp.svg",
+    image: "/images/product-erp.png",
     features: [
       "Centralized data management",
       "Real-time operational dashboards",
@@ -30,7 +30,7 @@ export const products: Product[] = [
     title: "Human Resource Management",
     description:
       "Manage the entire employee lifecycle from recruitment to retirement with payroll and performance automation.",
-    image: "/images/system-hrm.svg",
+    image: "/images/product-hrm.png",
     features: [
       "Applicant tracking system",
       "Automated payroll processing",
@@ -46,7 +46,7 @@ export const products: Product[] = [
     title: "Customer Relationship Management",
     description:
       "Build deeper customer connections with intelligent sales pipelines, campaign automation, and analytics.",
-    image: "/images/system-crm.svg",
+    image: "/images/product-crm.png",
     features: [
       "Visual sales pipeline",
       "Lead scoring and qualification",
@@ -62,7 +62,7 @@ export const products: Product[] = [
     title: "Financial Management",
     description:
       "Take complete control of your finances with real-time reporting and automated reconciliation workflows.",
-    image: "/images/system-accounting.svg",
+    image: "/images/product-accounting.png",
     features: [
       "General ledger management",
       "Accounts payable and receivable",
@@ -78,7 +78,7 @@ export const products: Product[] = [
     title: "Project Management",
     description:
       "Plan, track, and deliver projects with confidence using collaboration, milestones, and budget tracking.",
-    image: "/images/system-project.svg",
+    image: "/images/product-project.png",
     features: [
       "Gantt chart visualization",
       "Resource allocation and planning",
@@ -94,7 +94,7 @@ export const products: Product[] = [
     title: "Inventory Management",
     description:
       "Track stock levels across locations with real-time visibility, reorder automation, and barcode support.",
-    image: "/images/system-inventory.svg",
+    image: "/images/product-inventory.png",
     features: [
       "Real-time stock tracking",
       "Multi-warehouse management",
