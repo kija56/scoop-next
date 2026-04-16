@@ -1,20 +1,10 @@
 import type { Metadata } from "next";
-import LegacyHtmlPage from "@/components/legacy-html-page";
-import { loadLegacyPage } from "@/lib/legacy-page";
+import LegacyRoutePage from "@/components/legacy-route-page";
 
 export const metadata: Metadata = {
-  title: "Scoop | Sign Up",
+  title: "ScoopWorks | Sign Up",
 };
 
-export default async function SignUpPage() {
-  const page = await loadLegacyPage("signup.html");
-
-  return (
-    <LegacyHtmlPage
-      bodyAttributes={page.bodyAttributes}
-      bodyClass={page.bodyClass}
-      bodyInnerHtml={page.bodyInnerHtml}
-      inlineScripts={page.inlineScripts}
-    />
-  );
+export default function SignUpPage() {
+  return <LegacyRoutePage fileName="signup.html" />;
 }

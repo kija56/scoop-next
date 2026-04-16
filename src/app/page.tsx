@@ -1,20 +1,10 @@
 import type { Metadata } from "next";
-import LegacyHtmlPage from "@/components/legacy-html-page";
-import { loadLegacyPage } from "@/lib/legacy-page";
+import LegacyRoutePage from "@/components/legacy-route-page";
 
 export const metadata: Metadata = {
-  title: "Scoop Enterprise Systems That Scale With You",
+  title: "ScoopWorks Enterprise Systems That Scale With Your Business",
 };
 
-export default async function Home() {
-  const page = await loadLegacyPage("index.html");
-
-  return (
-    <LegacyHtmlPage
-      bodyAttributes={page.bodyAttributes}
-      bodyClass={page.bodyClass}
-      bodyInnerHtml={page.bodyInnerHtml}
-      inlineScripts={page.inlineScripts}
-    />
-  );
+export default function Home() {
+  return <LegacyRoutePage fileName="index.html" />;
 }

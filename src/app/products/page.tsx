@@ -7,8 +7,8 @@ import SiteFooter from "@/components/site-footer";
 import SiteCta from "@/components/site-cta";
 
 export const metadata: Metadata = {
-  title: "Products - Scoop",
-  description: "Explore Scoop enterprise products.",
+  title: "Products - ScoopWorks",
+  description: "Explore ScoopWorks enterprise products.",
 };
 
 export default function ProductsPage() {
@@ -23,7 +23,7 @@ export default function ProductsPage() {
               Enterprise systems. One platform.
             </h1>
             <p className="mt-5 !text-lg leading-8 text-slate-600 md:!text-xl">
-              Browse all Scoop modules and open a dedicated page for each product.
+              Browse all ScoopWorks modules and open a dedicated page for each product.
             </p>
           </div>
 

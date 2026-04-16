@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { products } from "@/lib/products";
 
@@ -12,9 +13,12 @@ export default function SiteHeader() {
     <header className="fixed left-0 right-0 top-0 z-50 border-b border-slate-200/70 bg-white/95 backdrop-blur">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
         <Link href="/" className="shrink-0">
-          <img
+          <Image
             src="/images/scoopworks-logo-dark.png"
             alt="ScoopWorks Logo"
+            width={180}
+            height={48}
+            unoptimized
             className="h-11 w-auto sm:h-12"
           />
         </Link>

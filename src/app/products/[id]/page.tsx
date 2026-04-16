@@ -22,11 +22,11 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
   const product = productsById[id];
 
   if (!product) {
-    return { title: "Product Not Found - Scoop" };
+    return { title: "Product Not Found - ScoopWorks" };
   }
 
   return {
-    title: `${product.name} - ${product.title} | Scoop`,
+    title: `${product.name} - ${product.title} | ScoopWorks`,
     description: product.description,
   };
 }

@@ -1,3 +1,6 @@
+import Image from "next/image";
+import Link from "next/link";
+
 export default function SiteFooter() {
   return (
     <footer>
@@ -5,12 +8,26 @@ export default function SiteFooter() {
         <div className="ji gp">
           <div className="tc uf ap gg fp">
             <div className="animate_top zd/2 to/4">
-              <a href="/">
-                <img src="/images/scoopworks-logo-dark.png" alt="ScoopWorks Logo" className="om" />
-                <img src="/images/scoopworks-logo-light.png" alt="ScoopWorks Logo" className="xc nm" />
-              </a>
+              <Link href="/">
+                <Image
+                  src="/images/scoopworks-logo-dark.png"
+                  alt="ScoopWorks Logo"
+                  width={180}
+                  height={48}
+                  unoptimized
+                  className="om"
+                />
+                <Image
+                  src="/images/scoopworks-logo-light.png"
+                  alt="ScoopWorks Logo"
+                  width={180}
+                  height={48}
+                  unoptimized
+                  className="xc nm"
+                />
+              </Link>
 
-              <p className="lc fb">Enterprise systems that scale with you, from ERP to inventory and beyond.</p>
+              <p className="lc fb">Enterprise systems that scale with your business, from ERP to inventory and beyond.</p>
 
               <ul className="tc wf cg">
                 <li><a href="#!" className="xl">Facebook</a></li>
@@ -24,19 +41,19 @@ export default function SiteFooter() {
               <div className="animate_top">
                 <h4 className="kk wm tj ec">Quick Links</h4>
                 <ul>
-                  <li><a href="/" className="sc xl vb">Home</a></li>
-                  <li><a href="/products" className="sc xl vb">Products</a></li>
-                  <li><a href="/#systems" className="sc xl vb">About</a></li>
-                  <li><a href="/#pricing" className="sc xl vb">Pricing</a></li>
+                  <li><Link href="/" className="sc xl vb">Home</Link></li>
+                  <li><Link href="/products" className="sc xl vb">Products</Link></li>
+                  <li><Link href="/#systems" className="sc xl vb">About</Link></li>
+                  <li><Link href="/#pricing" className="sc xl vb">Pricing</Link></li>
                 </ul>
               </div>
 
               <div className="animate_top">
                 <h4 className="kk wm tj ec">Products</h4>
                 <ul>
-                  <li><a href="/products/erp" className="sc xl vb">ERP</a></li>
-                  <li><a href="/products/hrm" className="sc xl vb">HRM</a></li>
-                  <li><a href="/products/crm" className="sc xl vb">CRM</a></li>
+                  <li><Link href="/products/erp" className="sc xl vb">ERP</Link></li>
+                  <li><Link href="/products/hrm" className="sc xl vb">HRM</Link></li>
+                  <li><Link href="/products/crm" className="sc xl vb">CRM</Link></li>
                 </ul>
               </div>
 
@@ -45,8 +62,8 @@ export default function SiteFooter() {
                 <ul>
                   <li><a href="#!" className="sc xl vb">Documentation</a></li>
                   <li><a href="#!" className="sc xl vb">API Reference</a></li>
-                  <li><a href="/blog-grid" className="sc xl vb">Blog</a></li>
-                  <li><a href="/#support" className="sc xl vb">Contact</a></li>
+                  <li><Link href="/blog-grid" className="sc xl vb">Blog</Link></li>
+                  <li><Link href="/#support" className="sc xl vb">Contact</Link></li>
                 </ul>
               </div>
 
@@ -79,7 +96,7 @@ export default function SiteFooter() {
             </ul>
           </div>
           <div className="animate_top">
-            <p>&copy; 2026 Scoop. All rights reserved.</p>
+            <p>&copy; 2026 ScoopWorks. All rights reserved.</p>
           </div>
         </div>
       </div>

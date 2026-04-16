@@ -1,15 +1,5 @@
-import LegacyHtmlPage from "@/components/legacy-html-page";
-import { loadLegacyPage } from "@/lib/legacy-page";
+import LegacyRoutePage from "@/components/legacy-route-page";
 
-export default async function NotFound() {
-  const page = await loadLegacyPage("404.html");
-
-  return (
-    <LegacyHtmlPage
-      bodyAttributes={page.bodyAttributes}
-      bodyClass={page.bodyClass}
-      bodyInnerHtml={page.bodyInnerHtml}
-      inlineScripts={page.inlineScripts}
-    />
-  );
+export default function NotFound() {
+  return <LegacyRoutePage fileName="404.html" />;
 }

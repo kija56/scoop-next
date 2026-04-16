@@ -52,19 +52,6 @@ export default function LegacyHtmlPage({
   }, [bodyAttributes, bodyClass]);
 
   useEffect(() => {
-    const moonIcons = Array.from(
-      document.querySelectorAll<HTMLImageElement>('img[src*="icon-moon.svg"]'),
-    );
-
-    moonIcons.forEach((icon) => {
-      const darkToggleWrap = icon.closest(".pc.h.io.pa.ra") as HTMLElement | null;
-      if (darkToggleWrap) {
-        darkToggleWrap.style.display = "none";
-      }
-    });
-  }, [bodyInnerHtml]);
-
-  useEffect(() => {
     let destroyed = false;
     let swiperInstance: { destroy: (deleteInstance?: boolean, cleanStyles?: boolean) => void } | null =
       null;
@@ -115,7 +102,7 @@ export default function LegacyHtmlPage({
 
   return (
     <>
-      <div dangerouslySetInnerHTML={{ __html: bodyInnerHtml }} />
+      <div suppressHydrationWarning dangerouslySetInnerHTML={{ __html: bodyInnerHtml }} />
       {inlineScripts.map((script) => (
         <Script
           key={scriptId(script)}
