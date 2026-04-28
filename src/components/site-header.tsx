@@ -15,7 +15,7 @@ export default function SiteHeader() {
   return (
     <header className="fixed left-0 right-0 top-0 z-50 border-b border-slate-200/70 bg-white/95 backdrop-blur">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
-        <a href="/" className="shrink-0">
+        <Link href="/" className="shrink-0">
           <Image
             src="/images/scoopworks-logo-dark.png"
             alt="ScoopWorks Logo"
@@ -24,12 +24,12 @@ export default function SiteHeader() {
             unoptimized
             className="h-11 w-auto sm:h-12"
           />
-        </a>
+        </Link>
 
         <nav className="hidden items-center gap-7 lg:flex">
-          <a href="/" className="text-sm font-medium text-slate-700 hover:text-slate-900">
+          <Link href="/" className="text-sm font-medium text-slate-700 hover:text-slate-900">
             Home
-          </a>
+          </Link>
 
           <div className="relative">
             <button
@@ -89,15 +89,15 @@ export default function SiteHeader() {
             )}
           </div>
 
-          <a href="/#systems" className="text-sm font-medium text-slate-700 hover:text-slate-900">
+          <Link href="/#systems" className="text-sm font-medium text-slate-700 hover:text-slate-900">
             About
-          </a>
+          </Link>
           <Link href="/blog-grid" className="text-sm font-medium text-slate-700 hover:text-slate-900">
             Blog
           </Link>
-          <a href="/#support" className="text-sm font-medium text-slate-700 hover:text-slate-900">
+          <Link href="/#support" className="text-sm font-medium text-slate-700 hover:text-slate-900">
             Contact
-          </a>
+          </Link>
           <Link
             href="/signin"
             className="text-sm font-medium text-slate-700 transition hover:text-slate-900"
@@ -124,9 +124,9 @@ export default function SiteHeader() {
       {menuOpen && (
         <div className="border-t border-slate-200 bg-white px-4 py-4 lg:hidden">
           <div className="mx-auto flex max-w-7xl flex-col gap-2">
-            <a href="/" onClick={() => setMenuOpen(false)} className="py-1.5 text-sm text-slate-700">
+            <Link href="/" onClick={() => setMenuOpen(false)} className="py-1.5 text-sm text-slate-700">
               Home
-            </a>
+            </Link>
             <Link href="/products" onClick={() => setMenuOpen(false)} className="py-1.5 text-sm text-slate-700">
               Products
             </Link>
@@ -140,15 +140,15 @@ export default function SiteHeader() {
                 {product.name} - {product.title}
               </Link>
             ))}
-            <a href="/#systems" onClick={() => setMenuOpen(false)} className="py-1.5 text-sm text-slate-700">
+            <Link href="/#systems" onClick={() => setMenuOpen(false)} className="py-1.5 text-sm text-slate-700">
               About
-            </a>
+            </Link>
             <Link href="/blog-grid" onClick={() => setMenuOpen(false)} className="py-1.5 text-sm text-slate-700">
               Blog
             </Link>
-            <a href="/#support" onClick={() => setMenuOpen(false)} className="py-1.5 text-sm text-slate-700">
+            <Link href="/#support" onClick={() => setMenuOpen(false)} className="py-1.5 text-sm text-slate-700">
               Contact
-            </a>
+            </Link>
           </div>
         </div>
       )}
